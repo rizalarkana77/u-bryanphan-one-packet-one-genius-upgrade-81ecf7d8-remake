@@ -1,8 +1,8 @@
 # One Packet, One Genius Upgrade — remake
 
-![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)
-![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/rizalarkana77/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8-remake/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/rizalarkana77/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8-remake/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/rizalarkana77/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8-remake/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/rizalarkana77/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8-remake/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
 
 Entry for the make.fun competition "One Packet, One Genius Upgrade":
 one vivid sentence, at most 180 characters, naming the single best
